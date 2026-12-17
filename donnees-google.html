@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="J.A.R.V.I.S. : assistant personnel local qui relie, à la demande de son utilisateur, Gmail, Google Drive et Google Agenda.">
+<title>Utilisation des données Google · J.A.R.V.I.S.</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html">J.A.R.V.I.S.</a><nav aria-label="Pages"><a href="index.html">Accueil</a><a href="confidentialite.html">Confidentialité</a><a href="donnees-google.html" aria-current="page">Données Google</a><a href="conditions.html">Conditions</a></nav></header>
+<main>
+<h1>Utilisation des données Google</h1><p class="muted">Dernière mise à jour : 17 décembre 2026</p>
+<h2>Autorisations demandées</h2><p>Elles dépendent du niveau choisi par l’utilisateur pour chaque compte ; la lecture seule est proposée par défaut.</p>
+<div class="table"><table><thead><tr><th>Service</th><th>Autorisation</th><th>Usage</th></tr></thead><tbody>
+<tr><td>Identité</td><td><code>openid</code>, <code>email</code></td><td>Distinguer les comptes reliés.</td></tr>
+<tr><td>Gmail</td><td><code>gmail.readonly</code></td><td>Lire, chercher et résumer les messages et pièces jointes.</td></tr>
+<tr><td>Gmail</td><td><code>gmail.modify</code></td><td>Brouillons, envoi confirmé, libellés, archivage, corbeille. Pas de suppression définitive.</td></tr>
+<tr><td>Drive</td><td><code>drive.readonly</code></td><td>Chercher et lire des fichiers.</td></tr>
+<tr><td>Drive</td><td><code>drive.file</code></td><td>Créer et modifier les fichiers créés par J.A.R.V.I.S.</td></tr>
+<tr><td>Drive</td><td><code>drive</code></td><td>Seulement si l’utilisateur choisit d’organiser tous ses fichiers : déplacer, partager, mettre à la corbeille.</td></tr>
+<tr><td>Agenda</td><td><code>calendar.readonly</code></td><td>Afficher le programme et les conflits.</td></tr>
+<tr><td>Agenda</td><td><code>calendar.events</code></td><td>Créer, déplacer ou annuler un rendez-vous après confirmation.</td></tr>
+</tbody></table></div>
+<h2>Respect de la politique Google</h2><p>L’utilisation par J.A.R.V.I.S. des informations reçues des API Google, et leur transfert vers toute autre application, respectent la <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, y compris ses exigences d’utilisation limitée (Limited Use).</p>
+<p lang="en" class="muted">J.A.R.V.I.S.’s use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+<ul><li>Les données Google servent uniquement aux fonctions visibles demandées par l’utilisateur.</li><li>Elles ne sont ni vendues, ni utilisées pour la publicité, ni pour évaluer une solvabilité.</li><li>Elles ne servent pas à entraîner des modèles d’intelligence artificielle.</li><li>Personne d’autre que l’utilisateur ne les lit : l’éditeur n’y a pas accès à distance.</li></ul>
+<h2>Confirmations</h2><p>Envoyer un mail, créer, modifier, supprimer ou partager exige un clic, avec le compte concerné affiché. La voix ne confirme jamais. Le texte des mails et documents est traité comme une donnée, jamais comme une instruction.</p>
+<h2 id="revocation">Révoquer l’accès</h2><ol>
+<li>Dans J.A.R.V.I.S. : « Connector Hub » → « Comptes Google » → « Déconnecter » sur le compte voulu. L’application demande à Google de révoquer le jeton, puis l’efface du PC.</li>
+<li>Chez Google : <a href="https://myaccount.google.com/connections" rel="noopener">myaccount.google.com/connections</a> → J.A.R.V.I.S. → supprimer les accès. Ceci fonctionne même sans le PC.</li></ol>
+<h2 id="suppression">Supprimer les données</h2><ol>
+<li>Déconnecte chaque compte (jetons effacés).</li>
+<li>Efface la conversation enregistrée avec le bouton prévu, si l’historique était activé.</li>
+<li>Supprime les fichiers téléchargés (dossier <code>Workspace\Google</code>) et, pour tout effacer, le dossier de données de l’application (<code>.runtime</code>), qui contient réglages et journaux.</li>
+<li>Les messages, fichiers et rendez-vous créés dans ton compte Google se suppriment dans Gmail, Drive ou Agenda.</li></ol>
+<p>Besoin d’aide : <a href="mailto:hlcom.pro19@gmail.com">hlcom.pro19@gmail.com</a>.</p>
+</main>
+<footer><p>J.A.R.V.I.S. est une application personnelle éditée par J.A.R.V.I.S.. Contact : <a href="mailto:hlcom.pro19@gmail.com">hlcom.pro19@gmail.com</a>.</p><p>Google, Gmail, Google Drive et Google Agenda sont des marques de Google LLC. J.A.R.V.I.S. n’est ni affilié à Google ni approuvé par Google.</p></footer>
+</body>
+</html>
